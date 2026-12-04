@@ -1,9 +1,9 @@
 {
-  "isPlaying": true,
-  "title": "NASA",
-  "artist": "DEAN, FKJ",
-  "albumArt": "https://i.scdn.co/image/ab67616d00001e02a99411e54ae3966c21fcb83d",
-  "trackUrl": "https://open.spotify.com/track/2y3opu08ybnMRziQFdvcZv",
-  "trackId": "2y3opu08ybnMRziQFdvcZv",
-  "fetchedAt": "2026-12-04T07:19:01.848Z"
+  "isPlaying": false,
+  "title": "",
+  "artist": "",
+  "albumArt": "",
+  "trackUrl": "",
+  "trackId": "",
+  "fetchedAt": "2026-12-04T16:09:23.527Z"
 }
