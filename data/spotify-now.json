@@ -1,9 +1,9 @@
 {
-  "isPlaying": false,
-  "title": "",
-  "artist": "",
-  "albumArt": "",
-  "trackUrl": "",
-  "trackId": "",
-  "fetchedAt": "2026-12-05T13:42:03.100Z"
+  "isPlaying": true,
+  "title": "Basics",
+  "artist": "TWICE",
+  "albumArt": "https://i.scdn.co/image/ab67616d00001e02c3040848e6ef0e132c5c8340",
+  "trackUrl": "https://open.spotify.com/track/63mL1DdcSFfxVJ9XGnSRQz",
+  "trackId": "63mL1DdcSFfxVJ9XGnSRQz",
+  "fetchedAt": "2026-12-06T02:43:47.779Z"
 }
