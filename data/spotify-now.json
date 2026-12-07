@@ -1,9 +1,9 @@
 {
-  "isPlaying": false,
-  "title": "",
-  "artist": "",
-  "albumArt": "",
-  "trackUrl": "",
-  "trackId": "",
-  "fetchedAt": "2026-12-06T10:57:29.146Z"
+  "isPlaying": true,
+  "title": "Little Saint Nick - 1991 Remix",
+  "artist": "The Beach Boys",
+  "albumArt": "https://i.scdn.co/image/ab67616d00001e0208c270b3ef1602ff84ed2c05",
+  "trackUrl": "https://open.spotify.com/track/5xlS0QkVrSH7ssEbBgBzbM",
+  "trackId": "5xlS0QkVrSH7ssEbBgBzbM",
+  "fetchedAt": "2026-12-07T01:13:54.822Z"
 }
