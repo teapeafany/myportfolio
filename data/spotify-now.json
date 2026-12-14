@@ -1,9 +1,9 @@
 {
-  "isPlaying": true,
-  "title": "It's Over",
-  "artist": "Djo",
-  "albumArt": "https://i.scdn.co/image/ab67616d00001e02f4277fb50a1306e63cef99b4",
-  "trackUrl": "https://open.spotify.com/track/6RKEqsKpd74G7UIPUbwSQT",
-  "trackId": "6RKEqsKpd74G7UIPUbwSQT",
-  "fetchedAt": "2026-12-13T13:54:43.688Z"
+  "isPlaying": false,
+  "title": "",
+  "artist": "",
+  "albumArt": "",
+  "trackUrl": "",
+  "trackId": "",
+  "fetchedAt": "2026-12-14T04:53:33.006Z"
 }
