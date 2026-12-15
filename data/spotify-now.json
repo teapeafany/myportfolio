@@ -1,9 +1,9 @@
 {
-  "isPlaying": true,
-  "title": "ホログラム",
-  "artist": "NICO Touches the Walls",
-  "albumArt": "https://i.scdn.co/image/ab67616d00001e02e7b3a134360b6a20d7533320",
-  "trackUrl": "https://open.spotify.com/track/3s067jTdOv8wnuUHeXdtjT",
-  "trackId": "3s067jTdOv8wnuUHeXdtjT",
-  "fetchedAt": "2026-12-14T22:00:23.072Z"
+  "isPlaying": false,
+  "title": "",
+  "artist": "",
+  "albumArt": "",
+  "trackUrl": "",
+  "trackId": "",
+  "fetchedAt": "2026-12-15T15:59:22.311Z"
 }
