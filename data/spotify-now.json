@@ -1,9 +1,9 @@
 {
-  "isPlaying": true,
-  "title": "the cure",
-  "artist": "Olivia Rodrigo",
-  "albumArt": "https://i.scdn.co/image/ab67616d00001e0279e480cbab8c7b86d277841a",
-  "trackUrl": "https://open.spotify.com/track/4EoJ151oQ5jY48z4RhSE96",
-  "trackId": "4EoJ151oQ5jY48z4RhSE96",
-  "fetchedAt": "2026-12-18T07:20:31.267Z"
+  "isPlaying": false,
+  "title": "",
+  "artist": "",
+  "albumArt": "",
+  "trackUrl": "",
+  "trackId": "",
+  "fetchedAt": "2026-12-18T14:11:15.060Z"
 }
