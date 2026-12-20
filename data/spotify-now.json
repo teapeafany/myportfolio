@@ -1,9 +1,9 @@
 {
-  "isPlaying": true,
-  "title": "ONLY",
-  "artist": "LEEHI",
-  "albumArt": "https://i.scdn.co/image/ab67616d00001e02d5d11b6ac4242aaa41c8be69",
-  "trackUrl": "https://open.spotify.com/track/6TBJkXHPhu3EsMk1bshwuI",
-  "trackId": "6TBJkXHPhu3EsMk1bshwuI",
-  "fetchedAt": "2026-12-20T18:55:31.378Z"
+  "isPlaying": false,
+  "title": "",
+  "artist": "",
+  "albumArt": "",
+  "trackUrl": "",
+  "trackId": "",
+  "fetchedAt": "2026-12-20T22:13:05.615Z"
 }
