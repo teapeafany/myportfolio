@@ -1,9 +1,9 @@
 {
-  "isPlaying": true,
-  "title": "U can do it !",
-  "artist": "DOMINO",
-  "albumArt": "https://i.scdn.co/image/ab67616d00001e02697fa4b0783fc22ae312d02e",
-  "trackUrl": "https://open.spotify.com/track/4RCJYly0A1qlytafv4Ko6T",
-  "trackId": "4RCJYly0A1qlytafv4Ko6T",
-  "fetchedAt": "2026-12-19T23:28:09.239Z"
+  "isPlaying": false,
+  "title": "",
+  "artist": "",
+  "albumArt": "",
+  "trackUrl": "",
+  "trackId": "",
+  "fetchedAt": "2026-12-20T02:16:38.040Z"
 }
