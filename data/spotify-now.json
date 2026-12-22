@@ -1,9 +1,9 @@
 {
-  "isPlaying": false,
-  "title": "",
-  "artist": "",
-  "albumArt": "",
-  "trackUrl": "",
-  "trackId": "",
-  "fetchedAt": "2026-12-22T11:44:55.622Z"
+  "isPlaying": true,
+  "title": "I'll Never Love Again - Film Version",
+  "artist": "Lady Gaga, Bradley Cooper",
+  "albumArt": "https://i.scdn.co/image/ab67616d00001e02e2d156fdc691f57900134342",
+  "trackUrl": "https://open.spotify.com/track/4A7EkKijzA4ryEoCRWJzdG",
+  "trackId": "4A7EkKijzA4ryEoCRWJzdG",
+  "fetchedAt": "2026-12-22T18:19:53.710Z"
 }
