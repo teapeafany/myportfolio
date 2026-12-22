@@ -1,9 +1,9 @@
 {
-  "isPlaying": true,
-  "title": "About You",
-  "artist": "The 1975",
-  "albumArt": "https://i.scdn.co/image/ab67616d00001e0200702474f8e0e2b6155d48e3",
-  "trackUrl": "https://open.spotify.com/track/3hEfpBHxgieRLz4t3kLNEg",
-  "trackId": "3hEfpBHxgieRLz4t3kLNEg",
-  "fetchedAt": "2026-12-22T04:12:39.212Z"
+  "isPlaying": false,
+  "title": "",
+  "artist": "",
+  "albumArt": "",
+  "trackUrl": "",
+  "trackId": "",
+  "fetchedAt": "2026-12-22T11:44:55.622Z"
 }
