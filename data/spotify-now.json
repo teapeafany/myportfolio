@@ -1,9 +1,9 @@
 {
-  "isPlaying": true,
-  "title": "DJ Play A Christmas Song",
-  "artist": "Cher",
-  "albumArt": "https://i.scdn.co/image/ab67616d00001e02ca05b9572fe6a6a7b23e6c91",
-  "trackUrl": "https://open.spotify.com/track/2ljUUoqlnRUGGa7bmpvevC",
-  "trackId": "2ljUUoqlnRUGGa7bmpvevC",
-  "fetchedAt": "2026-12-23T03:32:02.409Z"
+  "isPlaying": false,
+  "title": "",
+  "artist": "",
+  "albumArt": "",
+  "trackUrl": "",
+  "trackId": "",
+  "fetchedAt": "2026-12-23T10:50:40.505Z"
 }
