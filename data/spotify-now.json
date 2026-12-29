@@ -1,9 +1,9 @@
 {
-  "isPlaying": false,
-  "title": "",
-  "artist": "",
-  "albumArt": "",
-  "trackUrl": "",
-  "trackId": "",
-  "fetchedAt": "2026-12-23T10:50:40.505Z"
+  "isPlaying": true,
+  "title": "Mr. Incorrect",
+  "artist": "Malcolm Todd",
+  "albumArt": "https://i.scdn.co/image/ab67616d00001e022c1f34ecc1929fb59908aad1",
+  "trackUrl": "https://open.spotify.com/track/1JOUKim8ZlHaM5N43sQ9dq",
+  "trackId": "1JOUKim8ZlHaM5N43sQ9dq",
+  "fetchedAt": "2026-12-29T00:18:37.232Z"
 }
