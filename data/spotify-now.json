@@ -1,9 +1,9 @@
 {
-  "isPlaying": false,
-  "title": "",
-  "artist": "",
-  "albumArt": "",
-  "trackUrl": "",
-  "trackId": "",
-  "fetchedAt": "2026-12-29T15:55:55.615Z"
+  "isPlaying": true,
+  "title": "Mr. Loverman - Acoustic",
+  "artist": "Ricky Montgomery",
+  "albumArt": "https://i.scdn.co/image/ab67616d00001e023c74a4c2dd50e8aa3e313dbf",
+  "trackUrl": "https://open.spotify.com/track/4nA3Z1qfdGRIJsBwBZrE64",
+  "trackId": "4nA3Z1qfdGRIJsBwBZrE64",
+  "fetchedAt": "2026-12-29T22:06:52.528Z"
 }
