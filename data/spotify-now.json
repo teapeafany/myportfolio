@@ -1,9 +1,9 @@
 {
-  "isPlaying": true,
-  "title": "hope ur ok",
-  "artist": "Olivia Rodrigo",
-  "albumArt": "https://i.scdn.co/image/ab67616d00001e02a91c10fe9472d9bd89802e5a",
-  "trackUrl": "https://open.spotify.com/track/1zejeOnykpCoyVSit6Bwp3",
-  "trackId": "1zejeOnykpCoyVSit6Bwp3",
-  "fetchedAt": "2026-12-29T07:28:38.670Z"
+  "isPlaying": false,
+  "title": "",
+  "artist": "",
+  "albumArt": "",
+  "trackUrl": "",
+  "trackId": "",
+  "fetchedAt": "2026-12-29T15:55:55.615Z"
 }
