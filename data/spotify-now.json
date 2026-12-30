@@ -1,9 +1,9 @@
 {
-  "isPlaying": false,
-  "title": "",
-  "artist": "",
-  "albumArt": "",
-  "trackUrl": "",
-  "trackId": "",
-  "fetchedAt": "2026-12-30T02:40:53.685Z"
+  "isPlaying": true,
+  "title": "surprise party",
+  "artist": "Yel",
+  "albumArt": "https://i.scdn.co/image/ab67616d00001e023a594f14ed2068d7bb18d4fc",
+  "trackUrl": "https://open.spotify.com/track/3EnfWSTX14mhvBDTjGpmZG",
+  "trackId": "3EnfWSTX14mhvBDTjGpmZG",
+  "fetchedAt": "2026-12-30T17:33:07.974Z"
 }
