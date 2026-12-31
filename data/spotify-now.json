@@ -1,9 +1,9 @@
 {
-  "isPlaying": false,
-  "title": "",
-  "artist": "",
-  "albumArt": "",
-  "trackUrl": "",
-  "trackId": "",
-  "fetchedAt": "2026-12-30T22:56:13.776Z"
+  "isPlaying": true,
+  "title": "Butterflies",
+  "artist": "Hearts2Hearts",
+  "albumArt": "https://i.scdn.co/image/ab67616d00001e02d346fc1102eb417305b5358b",
+  "trackUrl": "https://open.spotify.com/track/3s3Eo4rb6aq3O62g6z6jtZ",
+  "trackId": "3s3Eo4rb6aq3O62g6z6jtZ",
+  "fetchedAt": "2026-12-31T03:34:17.721Z"
 }
