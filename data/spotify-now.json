@@ -1,9 +1,9 @@
 {
-  "isPlaying": true,
-  "title": "The End Of The World - From “Avengers: Doomsday”",
-  "artist": "SIENNA SPIRO",
-  "albumArt": "https://i.scdn.co/image/ab67616d00001e0230f4e9f1df826d5d2da6af34",
-  "trackUrl": "https://open.spotify.com/track/5TD9DWILo3k2FG7GmxyXML",
-  "trackId": "5TD9DWILo3k2FG7GmxyXML",
-  "fetchedAt": "2027-01-01T00:18:35.488Z"
+  "isPlaying": false,
+  "title": "",
+  "artist": "",
+  "albumArt": "",
+  "trackUrl": "",
+  "trackId": "",
+  "fetchedAt": "2027-01-01T07:20:28.534Z"
 }
